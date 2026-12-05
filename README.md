@@ -189,12 +189,12 @@ Example response from the API reference, abridged — real values depend on the 
 | `authors[].name` | string |  |
 | `authors[].affiliation` | string |  |
 | `abstract` | string |  |
-| `end_page` | object |  |
+| `end_page` | null |  |
 | `keywords` | string[] |  |
 | `subjects` | string[] |  |
-| `start_page` | object |  |
+| `start_page` | null |  |
 | `fulltext_url` | string |  |
-| `journal_issn` | object |  |
+| `journal_issn` | null |  |
 | `journal_title` | string |  |
 
 ## DOAJ Journal API
@@ -315,7 +315,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `id` | string |  |
 | `url` | string |  |
 | `eissn` | string |  |
-| `pissn` | object |  |
+| `pissn` | null |  |
 | `title` | string |  |
 | `has_apc` | boolean |  |
 | `license` | string |  |
