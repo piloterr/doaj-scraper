@@ -12,7 +12,7 @@ The **Piloterr DOAJ Scraper API** lets you extract public data from DOAJ as **cl
 - **DOAJ Journal API** — Fetch one DOAJ journal by ISSN, journal id, or a doaj.org toc URL.
 - **DOAJ Search API** — Search DOAJ articles or journals.
 
-Use it for price monitoring, assortment tracking, competitor analysis, product research or catalog enrichment.
+Use it for technology watch, research monitoring, competitive analysis or feeding AI and analytics pipelines.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
@@ -514,11 +514,11 @@ Ready-to-run examples live in the [`examples/`](examples) folder. Each one reads
 
 ## Practical use cases
 
-- **Price monitoring** — Track prices, promotions and availability over time to react to competitors.
-- **Assortment & catalog tracking** — Follow new products, delisted items and category changes.
-- **Competitor analysis** — Benchmark ranges, brands and positioning across retailers.
-- **Product research** — Spot best-sellers and trends from search results.
-- **Catalog enrichment** — Pull titles, images and attributes into your PIM or marketplace listings.
+- **Technology watch** — Follow new projects, models, papers or sites in your field.
+- **Research monitoring** — Track publications and updates on the topics you care about.
+- **Competitive analysis** — Benchmark products, repositories or websites against competitors.
+- **AI & RAG pipelines** — Feed models and agents with fresh, structured technical content.
+- **Analytics & dashboards** — Turn listings and metrics into datasets you can chart and alert on.
 
 ## Why Piloterr?
 
@@ -572,12 +572,11 @@ Use Piloterr from your own language with a typed client:
 
 ## Related scrapers
 
-- [Jobs Scraper API](https://github.com/piloterr/jobs-scraper)
-- [About You Scraper API](https://github.com/piloterr/aboutyou-scraper)
-- [Action Scraper API](https://github.com/piloterr/action-scraper)
-- [Adidas Scraper API](https://github.com/piloterr/adidas-scraper)
-- [Aeromotors Scraper API](https://github.com/piloterr/aeromotors-scraper)
-- [Aldi Scraper API](https://github.com/piloterr/aldi-scraper)
+- [arXiv Scraper API](https://github.com/piloterr/arxiv-scraper)
+- [GitHub Scraper API](https://github.com/piloterr/github-scraper)
+- [Hugging Face Scraper API](https://github.com/piloterr/huggingface-scraper)
+- [Reuters Scraper API](https://github.com/piloterr/reuters-scraper)
+- [Similarweb Scraper API](https://github.com/piloterr/similarweb-scraper)
 - [All Piloterr scrapers on GitHub](https://github.com/piloterr)
 
 ## Support
