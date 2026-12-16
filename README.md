@@ -16,9 +16,9 @@ Use it for technology watch, research monitoring, competitive analysis or feedin
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [DOAJ Article API](#doaj-article-api) | `/v2/doaj/article` | 1 | Fetch one DOAJ article by its id or by a doaj.org article URL. |
-| [DOAJ Journal API](#doaj-journal-api) | `/v2/doaj/journal` | 1 | Fetch one DOAJ journal by ISSN, journal id, or a doaj.org toc URL. |
-| [DOAJ Search API](#doaj-search-api) | `/v2/doaj/search` | 1 | Search DOAJ articles or journals. kind is article (default) or journal. Article ids and journal ISSNs are the detail keys. |
+| [DOAJ Article API](#doaj-article-api) | `/v2/doaj/article` | 100 | Fetch one DOAJ article by its id or by a doaj.org article URL. |
+| [DOAJ Journal API](#doaj-journal-api) | `/v2/doaj/journal` | 100 | Fetch one DOAJ journal by ISSN, journal id, or a doaj.org toc URL. |
+| [DOAJ Search API](#doaj-search-api) | `/v2/doaj/search` | 100 | Search DOAJ articles or journals. kind is article (default) or journal. Article ids and journal ISSNs are the detail keys. |
 
 ## Table of contents
 
@@ -52,7 +52,7 @@ pip install requests        # Python
 
 Fetch one DOAJ article by its id or by a doaj.org article URL.
 
-`GET | POST https://api.piloterr.com/v2/doaj/article` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/doaj/article` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -201,7 +201,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Fetch one DOAJ journal by ISSN, journal id, or a doaj.org toc URL.
 
-`GET | POST https://api.piloterr.com/v2/doaj/journal` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/doaj/journal` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -332,7 +332,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search DOAJ articles or journals. kind is article (default) or journal. Article ids and journal ISSNs are the detail keys.
 
-`GET | POST https://api.piloterr.com/v2/doaj/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/doaj/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -540,7 +540,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/doaj/article` **1**, `/v2/doaj/journal` **1**, `/v2/doaj/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/doaj/article` **100**, `/v2/doaj/journal` **100**, `/v2/doaj/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the DOAJ API return?
 
