@@ -8,17 +8,17 @@
 
 The **Piloterr DOAJ Scraper API** lets you extract public data from DOAJ as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **DOAJ Article API** — Fetch one DOAJ article by its id or by a doaj.org article URL.
+- **DOAJ Article API** — DOAJ article API: fetch one open access article from the Directory of Open Access Journals by its article id or doaj.org article URL.
 - **DOAJ Journal API** — Fetch one DOAJ journal by ISSN, journal id, or a doaj.org toc URL.
-- **DOAJ Search API** — Search DOAJ articles or journals.
+- **DOAJ Search API** — DOAJ search API: search articles or journals in the Directory of Open Access Journals by keyword or search URL, with article ids and journal ISSNs.
 
 Use it for technology watch, research monitoring, competitive analysis or feeding AI and analytics pipelines.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [DOAJ Article API](#doaj-article-api) | `/v2/doaj/article` | 100 | Fetch one DOAJ article by its id or by a doaj.org article URL. |
+| [DOAJ Article API](#doaj-article-api) | `/v2/doaj/article` | 100 | DOAJ article API |
 | [DOAJ Journal API](#doaj-journal-api) | `/v2/doaj/journal` | 100 | Fetch one DOAJ journal by ISSN, journal id, or a doaj.org toc URL. |
-| [DOAJ Search API](#doaj-search-api) | `/v2/doaj/search` | 100 | Search DOAJ articles or journals. kind is article (default) or journal. Article ids and journal ISSNs are the detail keys. |
+| [DOAJ Search API](#doaj-search-api) | `/v2/doaj/search` | 100 | DOAJ search API |
 
 ## Table of contents
 
@@ -50,7 +50,7 @@ pip install requests        # Python
 
 ## DOAJ Article API
 
-Fetch one DOAJ article by its id or by a doaj.org article URL.
+DOAJ article API: fetch one open access article from the Directory of Open Access Journals by its article id or doaj.org article URL.
 
 `GET | POST https://api.piloterr.com/v2/doaj/article` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -330,7 +330,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## DOAJ Search API
 
-Search DOAJ articles or journals. kind is article (default) or journal. Article ids and journal ISSNs are the detail keys.
+DOAJ search API: search articles or journals in the Directory of Open Access Journals by keyword or search URL, with article ids and journal ISSNs.
 
 `GET | POST https://api.piloterr.com/v2/doaj/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
